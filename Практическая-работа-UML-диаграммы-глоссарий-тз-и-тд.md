@@ -15,6 +15,7 @@
 
 <img width="1004" height="651" alt="image" src="https://github.com/user-attachments/assets/7f0f2d9d-dacf-4cf0-a0f0-0e73b6de33f7" />
 
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
@@ -960,8 +961,8 @@ p.Quotations, li.Quotations, div.Quotations
 	{mso-style-type:export-only;
 	text-autospace:ideograph-other;}
 @page WordSection1
-	{size:612.0pt 792.0pt;
-	margin:2.0cm 42.5pt 2.0cm 3.0cm;
+	{size:595.3pt 841.9pt;
+	margin:2.0cm 2.0cm 2.0cm 2.0cm;
 	mso-header-margin:36.0pt;
 	mso-footer-margin:36.0pt;
 	mso-paper-source:0;}
@@ -2303,7 +2304,7 @@ ul
 	mso-bidi-language:HI;}
 </style>
 <![endif]--><!--[if gte mso 9]><xml>
- <o:shapedefaults v:ext="edit" spidmax="1031"/>
+ <o:shapedefaults v:ext="edit" spidmax="1036"/>
 </xml><![endif]--><!--[if gte mso 9]><xml>
  <o:shapelayout v:ext="edit">
   <o:idmap v:ext="edit" data="1"/>
@@ -2312,6 +2313,8 @@ ul
 
 <body lang=RU style='tab-interval:35.4pt'>
 <!--StartFragment-->
+
+<h2><span style='mso-no-proof:yes'><o:p>&nbsp;</o:p></span></h2>
 
 <h2><span style='font-size:14.0pt;font-family:"Segoe UI Emoji",sans-serif;
 mso-bidi-font-family:"Segoe UI Emoji"'>&#128218;</span><span style='font-size:
@@ -2345,30 +2348,21 @@ style='font-family:"Times New Roman",serif'> Глоссарий</span><o:p></o:p
 Бот | Автоматизированный   аккаунт, выполняющий задачи по заданному сценарию (например, уведомления,   игры, интеграции).
 
 
-  <![endif]></v:textbox>
- <w:wrap type="square" anchorx="page" anchory="page"/>
-</v:rect><![endif]--><![if !vml]><img width=50 height=13
-src="file:///C:/Users/colleg/AppData/Local/Temp/msohtmlclip1/01/clip_image005.gif"
-align=left hspace=12 alt="Надпись: Notifcation" v:shapes="Rectangle_x0020_75"><![endif]><o:p></o:p></p>
+    <![endif]></v:textbox>
+  </v:rect><w:wrap type="topAndBottom" anchorx="page" anchory="page"/>
+ </v:group><![endif]--><![if !vml]><span style='mso-ignore:vglayout;position:
+ relative;z-index:251659264;left:-74px;top:0px;width:58px;height:1127px'><img
+ width=58 height=1127
+ src="file:///C:/Users/colleg/AppData/Local/Temp/msohtmlclip1/01/clip_image005.gif"
+ v:shapes="Group_x0020_23002 Rectangle_x0020_4016 Rectangle_x0020_4017 Rectangle_x0020_4018 Rectangle_x0020_4019"></span><![endif]><!--[if gte vml 1]></o:wrapblock><![endif]--><br
+style='mso-ignore:vglayout' clear=ALL>
+<o:p></o:p></p>
 
-<p class=MsoNormal style='margin-top:0cm;margin-right:0cm;margin-bottom:1.35pt;
-margin-left:18.15pt'><span lang=EN-US style='mso-ansi-language:EN-US'><o:p>&nbsp;</o:p></span></p>
+<p class=Textbody><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal style='margin-top:0cm;margin-right:0cm;margin-bottom:1.35pt;
-margin-left:18.15pt'><span lang=EN-US style='mso-ansi-language:EN-US'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal style='margin-top:0cm;margin-right:0cm;margin-bottom:1.35pt;
-margin-left:18.15pt'><span lang=EN-US style='mso-ansi-language:EN-US'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal style='tab-stops:center 211.2pt 316.3pt'><span
-style='font-family:"Times New Roman",serif;mso-fareast-font-family:"Times New Roman"'><span
-style='mso-tab-count:1'>                                                                       </span></span><o:p></o:p></p>
-
-<p class=MsoNormal style='margin-top:0cm;margin-right:523.25pt;margin-bottom:
-0cm;margin-left:-72.0pt;margin-bottom:.0001pt'><o:p>&nbsp;</o:p></p>
+<p class=Textbody><o:p>&nbsp;</o:p></p>
 
 <!--EndFragment-->
 </body>
 
 </html>
-
